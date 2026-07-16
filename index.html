@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            background: radial-gradient(circle, #5e0c20 0%, #2a030d 60%, #1a0108 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .tarjeta {
+            width: 420px;
+            padding: 60px 40px;
+            text-align: center;
+            border: 25px solid #d4af37;
+            border-image: linear-gradient(to bottom, #d4af37, #b8860b, #d4af37) 30;
+            /* Fondo elegante con textura de papel antiguo sutil */
+            background-color: #fffaf0;
+            background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png');
+            box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+        }
+
+        h1 { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: #5c0017; margin-bottom: 5px; font-weight: 400; }
+        .nombres { font-family: 'Cormorant Garamond', serif; font-size: 45px; color: #4a0416; font-weight: bold; margin: 15px 0; line-height: 1.2; }
+        .subtitulo { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #b8860b; margin-bottom: 25px; font-style: italic; }
+        
+        .detalle-fecha {
+            font-size: 18px;
+            color: #4a0416;
+            font-weight: bold;
+            margin: 20px 0;
+            border-top: 1px solid #d4af37;
+            border-bottom: 1px solid #d4af37;
+            padding: 10px 0;
+        }
+
+        .texto-emotivo { font-size: 15px; color: #444; line-height: 1.6; margin-bottom: 30px; font-weight: 300; }
+        
+        .btn-confirmar { 
+            padding: 15px 35px;
+            text-transform: uppercase;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            background: #25d366; 
+            color: white;
+            border-radius: 5px;
+            transition: 0.3s;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        .btn-confirmar:hover { background: #128c7e; transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+
+    <div class="tarjeta">
+        <h1>Una celebración especial para dos seres de amor</h1>
+        
+        <div class="nombres">Silvia del Carmen & Liam</div>
+        <div class="subtitulo">Porque la alegría se comparte mejor en familia</div>
+        
+        <div class="detalle-fecha">
+            Domingo 19 | 4:00 PM
+            <p>lugar conocido</p>
+        </div>
+        
+        <div class="texto-emotivo">
+            "A ti, mamá <b>Silvia del Carmen</b>, por ser nuestra guía y nuestra paz.<br>
+            Y a ti, mi pequeño <b>Liam</b>, por llenar nuestros días de sonrisas inigualables.<br><br>
+            Los invitamos a ser parte de este convivio donde honramos la vida y el amor que nos hace familia."
+        </div>
+
+        <a href="https://wa.me/529821096413?text=Confirmo%20mi%20asistencia%20a%20la%20fiesta%20de%20Silvia%20y%20Liam" class="btn-confirmar">
+            Confirmar Asistencia
+        </a>
+    </div>
+
+</body>
+</html>

@@ -2,6 +2,8 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <!-- Esta línea es vital para el diseño responsivo -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
     <style>
         body {
@@ -12,26 +14,28 @@
             align-items: center;
             min-height: 100vh;
             font-family: 'Montserrat', sans-serif;
+            padding: 20px; /* Espacio extra para que no pegue en móviles */
         }
 
         .tarjeta {
-            width: 420px;
-            padding: 60px 40px;
+            width: 100%;
+            max-width: 420px; /* No será más ancha que 420px, pero sí más pequeña */
+            padding: 40px 20px; /* Padding reducido para mejor ajuste */
             text-align: center;
-            border: 25px solid #d4af37;
+            border: 15px solid #d4af37;
             border-image: linear-gradient(to bottom, #d4af37, #b8860b, #d4af37) 30;
-            /* Fondo elegante con textura de papel antiguo sutil */
             background-color: #fffaf0;
             background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png');
-            box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            box-sizing: border-box; /* Asegura que el padding no sume ancho extra */
         }
 
-        h1 { font-family: 'Cormorant Garamond', serif; font-size: 24px; color: #5c0017; margin-bottom: 5px; font-weight: 400; }
-        .nombres { font-family: 'Cormorant Garamond', serif; font-size: 45px; color: #4a0416; font-weight: bold; margin: 15px 0; line-height: 1.2; }
-        .subtitulo { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #b8860b; margin-bottom: 25px; font-style: italic; }
+        h1 { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #5c0017; margin-bottom: 5px; }
+        .nombres { font-family: 'Cormorant Garamond', serif; font-size: 32px; color: #4a0416; font-weight: bold; margin: 15px 0; line-height: 1.1; }
+        .subtitulo { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: #b8860b; margin-bottom: 20px; font-style: italic; }
         
         .detalle-fecha {
-            font-size: 18px;
+            font-size: 16px;
             color: #4a0416;
             font-weight: bold;
             margin: 20px 0;
@@ -40,35 +44,40 @@
             padding: 10px 0;
         }
 
-        .texto-emotivo { font-size: 15px; color: #444; line-height: 1.6; margin-bottom: 30px; font-weight: 300; }
+        .detalle-fecha p { margin: 5px 0 0 0; font-size: 14px; font-weight: 300; }
+
+        .texto-emotivo { font-size: 14px; color: #444; line-height: 1.5; margin-bottom: 25px; }
         
         .btn-confirmar { 
-            padding: 15px 35px;
+            padding: 12px 25px;
             text-transform: uppercase;
             font-weight: bold;
-            cursor: pointer;
             text-decoration: none;
             display: inline-block;
             background: #25d366; 
             color: white;
             border-radius: 5px;
             transition: 0.3s;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
         }
-        .btn-confirmar:hover { background: #128c7e; transform: translateY(-3px); }
+        .btn-confirmar:hover { background: #128c7e; }
+
+        /* Ajuste para pantallas muy pequeñas */
+        @media (max-width: 400px) {
+            .nombres { font-size: 28px; }
+            .tarjeta { border-width: 10px; padding: 30px 15px; }
+        }
     </style>
 </head>
 <body>
 
     <div class="tarjeta">
         <h1>Una celebración especial para dos seres de amor</h1>
-        
         <div class="nombres">Silvia del Carmen & Liam</div>
         <div class="subtitulo">Porque la alegría se comparte mejor en familia</div>
         
         <div class="detalle-fecha">
             Domingo 19 | 4:00 PM
-            <p>lugar conocido</p>
+            <p>Lugar conocido</p>
         </div>
         
         <div class="texto-emotivo">
